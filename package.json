@@ -1,0 +1,15 @@
+{
+  "name": "wellness-intelligence-agent",
+  "version": "1.1.0",
+  "description": "AI-powered wellness agent — daily health advice, exercise guides, nutrition recipes, sleep optimization, mental clarity, routine planning, calorie counting, and motivation.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
